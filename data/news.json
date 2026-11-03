@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "messages": [
+    {
+      "id": "65291abc-495e-4284-982d-e46f53a49b3e",
+      "date": "2026-11-03",
+      "title": "Welcome to the Leeds Transplant Team app",
+      "body": "An unofficial companion app for the Leeds team. Browse the schedule, then tap \"Add to schedule\" on an event to say who's going. Birmingham 2027 details will appear here as soon as they're published."
+    }
+  ]
+}
